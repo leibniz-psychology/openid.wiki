@@ -1,6 +1,6 @@
 # Provider Settings
 
-On this page alle necessary provider settings are explained in detail:
+All necessary OpenID provider settings are explained in detail on this page:
 
 ## All Plugin settings:
 
@@ -21,8 +21,6 @@ It is possible to configure a custom provider within the OpenID plugin. This can
 ## OpenID Connect Provider Settings:
 
 Besides the custom provider this plugin currently supports ORCID, Google, Microsoft and Apple as OpenID Connect Provider. To get them to work only the client_id and secret is required, because the plugin already knows the `.../.well-known/openid-configuration` for each provider.
-
-How to get the client_id and the client_secret is explained in the below.
 
 ![OpenID Connect Settings](https://user-images.githubusercontent.com/7657717/98542178-cf17a380-2290-11eb-9f7e-c636324de9af.jpg)
 
