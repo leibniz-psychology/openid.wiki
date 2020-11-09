@@ -2,13 +2,6 @@
 
 All necessary OpenID provider settings are explained in detail on this page:
 
-## All Plugin settings:
-
-![Settings Overview](https://user-images.githubusercontent.com/7657717/98542170-cd4de000-2290-11eb-8d09-a3acfc39c5be.jpg)
-
-This image shows all available plugin settings, but on this page only the provider settings are explained. For the advanced settings please have a look at the 'Advanced Settings' page.
-
-
 ## Custom Provider:
 It is possible to configure a custom provider within the OpenID plugin. This can be used e.g. for a self-hosted Keycloak or another OpenID Connect server.
 
