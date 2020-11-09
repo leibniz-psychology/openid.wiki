@@ -27,7 +27,7 @@ If this setting is enabled, the OJS/OMP/OPS user details will be overwritten by 
 
 ## Plugin secret: 
 
-First of all this secret is used to hide the unique OpenID identifier. But it is also important for the following setting.
+This secret is used to hide the unique OpenID identifier in the HTML source code. It is also important for the next setting.
 
 ## Enable automatic API key generation
 
