@@ -1,0 +1,1 @@
+&copy; [Leibniz Institute for Psychology](https://leibniz-psychology.org/en/)
