@@ -14,8 +14,8 @@ It is possible to configure a custom provider within the OpenID plugin. This can
 
 ![Costum Provider Settings](https://user-images.githubusercontent.com/7657717/98542174-ce7f0d00-2290-11eb-89dc-ea6243dacd27.jpg)
 
-- In general every certified OpenID Provider should have the endpoint `.../.well-known/openid-configuration`. It is important that this endpoint is used in the text field 'configuration URL', because this URL is used to get all important endpoints for authentication, token validation and user details.
-- It is also important the enter a valid client_id and client_secret. If you don't have these information, ask the person responsible for your OpenID Connect provider. 
+- In general every certified OpenID Provider should have the endpoint `.../.well-known/openid-configuration`. It is important that this endpoint is set as the 'configuration URL', as this URL is used to obtain all the important endpoints for authentication, token validation and user details.
+- It is also important to enter a valid client_id and client_secret. If you do not have this information, ask the person responsible for your OpenID Connect provider. 
 
 
 ## OpenID Connect Provider Settings:
