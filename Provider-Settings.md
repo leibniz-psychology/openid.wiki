@@ -11,7 +11,7 @@ It is possible to configure a custom provider within the OpenID plugin. This can
 - It is also important to enter a valid client_id and client_secret. If you do not have this information, ask the person responsible for your OpenID Connect provider. 
 
 
-## OpenID Connect Provider Settings:
+## OpenID Connect Provider:
 
 Besides the custom provider this plugin currently supports ORCID, Google, Microsoft and Apple as OpenID Connect Provider. To get them to work only the client_id and secret is required, because the plugin already knows the `.../.well-known/openid-configuration` for each provider.
 
