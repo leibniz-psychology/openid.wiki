@@ -21,7 +21,7 @@ If yes:|
 If no | 
 ![](https://user-images.githubusercontent.com/7657717/98556438-540bb880-22a3-11eb-8ff1-568f19ba4359.jpg) |  
 
-## Enable OpenID provider user data synchronization:
+## Enable OpenID user details synchronization:
 
 If this setting is enabled, the OJS/OMP/OPS user details will be overwritten by the transmitted OpenID user details. Currently this works only for first name, last name and email. If you want to prevent users from being able to change their personal information in multiple places, enable this and the corresponding read-only options.
 
